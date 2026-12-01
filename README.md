@@ -1,4 +1,4 @@
-# INNOSKILL Event Finder
+Event Finder
 
 A web application that detects and displays live events within a 10km radius of the user's location. The app is specifically focused on INNOSKILL events at Manav Rachna International Institute of Research and Studies.
 
